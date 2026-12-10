@@ -1,0 +1,23 @@
+{
+  "status": "experimental-not-production",
+  "source": "https://github.com/COLORREF/Mizuki-Qt",
+  "source_commit": "d774782",
+  "qt": "6.12.1",
+  "emscripten": "5.0.5",
+  "kit": "wasm_multithread",
+  "tested_date": "2026-12-10",
+  "artifacts": {
+    "Mizuki-Qt.js": {
+      "bytes": 267536,
+      "sha256": "564bf6b89c336b5bf5c7e20bbacfd876640a46e2b201425480e1ddc5bfe1d673"
+    },
+    "Mizuki-Qt.wasm": {
+      "bytes": 20429232,
+      "sha256": "5edc4e5590521d724b3f4be895677cccbd1d078d9ca82edd876983265a940059"
+    },
+    "qtloader.js": {
+      "bytes": 13437,
+      "sha256": "adfabb64c306a4d30c0035df6e24ac099a081e4fdfdda79275b5eba2c9437beb"
+    }
+  }
+}
