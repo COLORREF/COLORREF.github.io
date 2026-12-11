@@ -2,11 +2,12 @@
 
 **实验测试版本，非正式发布。** 替换历史 Qt analogclock 测试示例，不创建正式 Release。
 
-- Qt 6.12.1 wasm_multithread / Emscripten 5.0.5 / Release 编译。
-- 前端来源：Mizuki-Qt 工作区，基于提交 d774782；产物哈希见 build-info.json。
-- 入口 index.html；包含 JS、WASM、匹配的 qtloader、静态 JSON、图片和字体。
+- Qt 6.12.1 wasm_multithread / Emscripten 5.0.5 / Release / C++20 编译，轮播背景使用 QQuickWidget。
+- 前端来源：Mizuki-Qt 工作区，基于提交 0248b13（2026-12-11 全量重编译）；产物哈希见 build-info.json。
+- 入口 index.html；wasm-build.json 指向带 multithread 后缀的 JS/WASM，使用内容哈希更新缓存。
+- 配置位于 config/，图片位于 Images/，仅携带配置所需字体；保留原有文章目录和许可说明。
 - 仅上传公开站点，不包含 Django、虚拟环境或私有原稿。
-- 本机 Edge 已验证两种套件的渲染、分类筛选、分页；此仓库测试 Pages 多线程部署。
+- 此仓库仅部署多线程测试版，不提供单线程回退。
 
 ## GitHub Pages 启动
 

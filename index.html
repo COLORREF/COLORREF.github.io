@@ -415,7 +415,22 @@
                 if (!await ensureWasmIsolation(setStatus)) return;
                 setStatus('正在加载 Qt WebAssembly 多线程测试版...');
 
+                const response = await fetch('wasm-build.json', { cache: 'no-store' });
+                if (!response.ok) throw new Error('没有可用的 WASM 构建，请先编译并部署。');
+                const build = await response.json();
+                if (build.variant !== 'multithread'
+                    || build.stem !== `Mizuki-Qt-${build.variant}`)
+                    throw new Error('无效的 WASM 构建信息');
+                await new Promise((resolve, reject) => {
+                    const script = document.createElement('script');
+                    script.src = `${build.stem}.js?v=${build.js_sha256}`;
+                    script.onload = resolve;
+                    script.onerror = () => reject(new Error(`无法加载 ${build.stem}.js`));
+                    document.head.appendChild(script);
+                });
                 const instance = await qtLoad({
+                    locateFile: (file, prefix) => file.endsWith('.wasm')
+                        ? `${build.stem}.wasm?v=${build.wasm_sha256}` : (prefix || '') + file,
                     qt: {
                         onLoaded: () => {
                             setStatus('加载完成');
@@ -433,7 +448,7 @@
                         },
                         entryFunction: window.Mizuki_Qt_entry,
                         containerElements: [screen],
-                        
+
                     }
                 });
             } catch (e) {
@@ -446,7 +461,6 @@
         }
     </script>
     <script src="isolation.js"></script>
-    <script src="Mizuki-Qt.js"></script>
     <script type="text/javascript" src="qtloader.js"></script>
   </body>
 </html>

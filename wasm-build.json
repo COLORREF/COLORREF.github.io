@@ -1,0 +1,6 @@
+{
+  "variant": "multithread",
+  "stem": "Mizuki-Qt-multithread",
+  "js_sha256": "57ad29653997247623a86cef98a470d5997141809683e4db857d75aa811f614e",
+  "wasm_sha256": "58b72a620a8da35ea6be9a15e5b2dfb38dab6da75d31c5d58f29b45ad37b1e74"
+}
