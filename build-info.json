@@ -21,8 +21,8 @@
       "sha256": "adfabb64c306a4d30c0035df6e24ac099a081e4fdfdda79275b5eba2c9437beb"
     },
     "wasm-build.json": {
-      "bytes": 234,
-      "sha256": "2656b56c0a988dd3271072b61ad2c93950e6fe2117f1ee6ca2164494985de43b"
+      "bytes": 240,
+      "sha256": "999012f7fb899de0d278e7d4e2e0e77534f84807d9bea73fbc1b74997cf9937f"
     }
   }
 }

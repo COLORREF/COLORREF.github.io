@@ -1,0 +1,5 @@
+# Preserve compiler/deployment bytes so published SHA-256 values stay valid.
+Mizuki-Qt-*.js -text
+*.wasm -text
+qtloader.js -text
+wasm-build.json -text
