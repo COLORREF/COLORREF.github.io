@@ -1,0 +1,11 @@
+{
+  "theme_mode": "system",
+  "hue": 315,
+  "style": "tonalSpot",
+  "spec": "2025",
+  "background": "banner",
+  "layout": "list",
+  "texture": "starlight",
+  "texture_opacity": 0.12,
+  "reduce_motion": false
+}

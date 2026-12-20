@@ -1,28 +1,28 @@
 {
   "status": "experimental-not-production",
-  "source": "https://github.com/COLORREF/Mizuki-Qt",
-  "source_commit": "0248b131e5949a0242688ccced52ca7f61364e45",
+  "source": "https://github.com/COLORREF/Shirone-Qt",
+  "source_commit": "4b17fec43d2f33bec3fbd7fd66e8b23c451f5730",
   "qt": "6.12.1",
   "emscripten": "5.0.5",
   "kit": "wasm_multithread",
   "cxx_standard": 20,
-  "built_date": "2026-12-11",
+  "built_date": "2026-12-20",
   "artifacts": {
-    "Mizuki-Qt-multithread.js": {
-      "bytes": 270229,
-      "sha256": "57ad29653997247623a86cef98a470d5997141809683e4db857d75aa811f614e"
+    "Shirone-Qt-multithread.js": {
+      "bytes": 270235,
+      "sha256": "43d05c2462efd7f0d4e0d091111bfe8377cb876ac17e62976a24bb22ad932d06"
     },
-    "Mizuki-Qt-multithread.wasm": {
-      "bytes": 29614753,
-      "sha256": "58b72a620a8da35ea6be9a15e5b2dfb38dab6da75d31c5d58f29b45ad37b1e74"
+    "Shirone-Qt-multithread.wasm": {
+      "bytes": 30004614,
+      "sha256": "371bfef5bc089d79137a7d235a3288cacf9d5ee30e9279825ff15cd692134eea"
     },
     "qtloader.js": {
       "bytes": 13437,
       "sha256": "adfabb64c306a4d30c0035df6e24ac099a081e4fdfdda79275b5eba2c9437beb"
     },
     "wasm-build.json": {
-      "bytes": 240,
-      "sha256": "999012f7fb899de0d278e7d4e2e0e77534f84807d9bea73fbc1b74997cf9937f"
+      "bytes": 241,
+      "sha256": "5844c4bc94d13c4eff0c7df691ab6675f3606a05bc6dc397a413fbbae78f5f3b"
     }
   }
 }

@@ -9,7 +9,11 @@
         and Qt device independent pixels. -->
     <meta name="viewport" content="width=device-width, height=device-height, user-scalable=0"/>
 
-    <title>Mizuki-Qt 多线程 WASM 测试 · 非正式发布</title>
+    <!-- site:head -->
+    <title>Shirone-Qt 多线程 WASM 测试 · 非正式发布</title>
+    <meta name="description" content="A Material 3 anime blog">
+    <link rel="icon" href="data:,">
+    <!-- /site:head -->
     <style>
       :root {
         color-scheme: light dark;
@@ -360,8 +364,10 @@
     <figure id="qtspinner" aria-live="polite">
       <section class="loader-shell" aria-label="Qt WebAssembly loading">
         <div class="loader-mark" aria-hidden="true"></div>
-        <h1 class="loader-title">Mizuki-Qt</h1>
-        <p class="loader-meta">Qt for WebAssembly · Mizuki-Qt</p>
+        <!-- site:loader -->
+        <h1 class="loader-title">Shirone</h1>
+        <p class="loader-meta">Qt for WebAssembly · Shirone</p>
+        <!-- /site:loader -->
         <div class="loader-bar" aria-hidden="true"></div>
         <div id="qtstatus" role="status"></div>
         <div class="status-actions" id="statusActions">
@@ -401,7 +407,7 @@
                 `Service Worker API: ${'serviceWorker' in navigator}`,
                 `Service Worker 已接管: ${check(() => !!navigator.serviceWorker?.controller)}`,
                 `Service Worker 状态: ${check(() => navigator.serviceWorker?.controller?.state || '无控制器')}`,
-                `隔离刷新标记: ${check(() => sessionStorage.getItem('mizuki-isolation-reload') || '无')}`,
+                `隔离刷新标记: ${check(() => sessionStorage.getItem('shirone-isolation-reload') || '无')}`,
                 '',
                 '共享内存检查不代表完整的线程启动测试。',
                 '若 crossOriginIsolated=false，需结合 Service Worker 接管状态判断隔离是否生效；不能仅据此认定浏览器不支持多线程。',
@@ -479,8 +485,16 @@
                 if (!response.ok) throw new Error('没有可用的 WASM 构建，请先编译并部署。');
                 const build = await response.json();
                 if (build.variant !== 'multithread'
-                    || build.stem !== `Mizuki-Qt-${build.variant}`)
+                    || build.stem !== `Shirone-Qt-${build.variant}`)
                     throw new Error('无效的 WASM 构建信息');
+                if (build.variant === 'multithread') {
+                    if (!window.isSecureContext)
+                        throw new Error('多线程 WASM 需要安全上下文。手机通过局域网 IP 访问 HTTP 不满足条件，请使用手机信任的 HTTPS 地址；http://localhost 例外仅适用于浏览器所在设备。');
+                    if (!window.crossOriginIsolated)
+                        throw new Error('跨源隔离未生效。请确认网页响应包含 COOP: same-origin 和 COEP: require-corp，并检查浏览器兼容性。');
+                    if (typeof SharedArrayBuffer !== 'function')
+                        throw new Error('当前浏览器未开放 SharedArrayBuffer，无法运行多线程 WASM。');
+                }
                 await new Promise((resolve, reject) => {
                     const script = document.createElement('script');
                     script.src = `${build.stem}.js?v=${build.js_sha256}`;
@@ -506,7 +520,7 @@
                             setStatus(exitMessage, exitData.code !== 0);
                             showUi(spinner);
                         },
-                        entryFunction: window.Mizuki_Qt_entry,
+                        entryFunction: window.Shirone_Qt_entry,
                         containerElements: [screen],
 
                     }
