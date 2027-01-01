@@ -39,3 +39,9 @@ Banner、头像与资料文案从静态 JSON 读取，Qt 资源包仅保留配�
 已复制22篇文章、6条瞬间、2个系列和1个片段到 `run/server/content`，原稿保持非公开；文章随附图片按原目录映射至 `www/Images/Posts`，补全4首曲目的封面（保留已有 dazbee），复用现有 Banner、头像和字体。未复制音频及未实现页面的专用素材，外链也未下载。
 
 逐文件来源、目标路径和 SHA-256 见 [manifest.json](https://github.com/COLORREF/Shirone-Qt/blob/4b17fec43d2f33bec3fbd7fd66e8b23c451f5730/run/server/archive/manifest.json)，上游 MIT 许可副本见 [UPSTREAM-LICENSE](https://github.com/COLORREF/Shirone-Qt/blob/4b17fec43d2f33bec3fbd7fd66e8b23c451f5730/run/server/content/UPSTREAM-LICENSE)；第三方图片版权仍归其原作者。兼容封面和私有目录的说明见[内容集说明](https://github.com/COLORREF/Shirone-Qt/blob/4b17fec43d2f33bec3fbd7fd66e8b23c451f5730/run/server/content/README.md)。静态生成和部署见[静态首页说明](https://github.com/COLORREF/Shirone-Qt/blob/4b17fec43d2f33bec3fbd7fd66e8b23c451f5730/docs/static-home.md)。
+
+## 阶段测试资源（2027-01-01）
+
+- 《晨光 · Daybreak》和《月色 · Moonlit》由 Sound 生成，经过音量调整、尾音整理和 MP3 编码。两张 SVG 封面为本站绘制。曲目切换模式图标取自 `@iconify-json/material-symbols` 1.2.102（Apache-2.0）。
+- 测试相册采用本站放映室示例的图片。项目和游戏页面使用无封面布局。开发用相册照片及项目和游戏示例封面未发布。
+- `assets/audio/` 是文章语音示例。字体目录含 JetBrains Mono 的许可文件。本文上方的来源链接对应当时的迁移记录。

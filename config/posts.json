@@ -1,5 +1,40 @@
 [
   {
+    "id": "markdown-gallery",
+    "title": "Markdown 渲染全览 · 光影放映室",
+    "published_at": "2026-12-31T00:00:00+08:00",
+    "updated_at": "2026-12-31T00:00:00+08:00",
+    "description": "一张电影票，带你试遍文字排版、图集、折叠面板、代码树、公式与图表。还可以点开短片，亲手调一调 MDX 放映台。",
+    "category_id": "category-865ff20f908fc093",
+    "category_name": "功能展示",
+    "tags": [
+      "MDX",
+      "Markdown",
+      "Mermaid",
+      "Shirone",
+      "渲染演示"
+    ],
+    "series_id": null,
+    "word_count": 1867,
+    "pinned": true,
+    "encrypted": false,
+    "cover_url": "Images/Posts/markdown-gallery/cover.png?v=e90a26c21bd2",
+    "body_url": "config/articles/post-9d1d0a1f4828ddfb.json?v=18fd98cf1bde",
+    "reading": {
+      "prev": "guide",
+      "next": null,
+      "related": [
+        "mdx-showcase",
+        "markdown-mermaid",
+        "guide"
+      ],
+      "random": [
+        "image-grid-demo",
+        "video"
+      ]
+    }
+  },
+  {
     "id": "guide",
     "title": "Shirone Authoring & Usage Guide",
     "published_at": "2026-08-26T00:00:00+08:00",
@@ -15,11 +50,24 @@
       "Shirone"
     ],
     "series_id": null,
-    "word_count": 636,
+    "word_count": 614,
     "pinned": true,
     "encrypted": false,
     "cover_url": "Images/Posts/guide/cover.jpeg?v=668a01659f6b",
-    "body_url": "config/articles/post-83ca68be6227af2f.json?v=3e97d548d88d"
+    "body_url": "config/articles/post-83ca68be6227af2f.json?v=d74e6e88dc95",
+    "reading": {
+      "prev": "encrypted-demo",
+      "next": "markdown-gallery",
+      "related": [
+        "expressive-code",
+        "markdown",
+        "markdown-enhancements"
+      ],
+      "random": [
+        "option-groups",
+        "video"
+      ]
+    }
   },
   {
     "id": "encrypted-demo",
@@ -40,7 +88,20 @@
     "pinned": true,
     "encrypted": true,
     "cover_url": null,
-    "body_url": null
+    "body_url": null,
+    "reading": {
+      "prev": "markdown-enhancements",
+      "next": "guide",
+      "related": [
+        "image-grid-demo",
+        "markdown-mermaid",
+        "expressive-code"
+      ],
+      "random": [
+        "video",
+        "steps"
+      ]
+    }
   },
   {
     "id": "markdown-enhancements",
@@ -58,11 +119,24 @@
       "Theme"
     ],
     "series_id": "markdown-syntax-guide",
-    "word_count": 481,
+    "word_count": 417,
     "pinned": true,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-1f8d9047b83c6730.json?v=f1991be36e7f"
+    "body_url": "config/articles/post-1f8d9047b83c6730.json?v=1b9de348bd4d",
+    "reading": {
+      "prev": "markdown-extended",
+      "next": "encrypted-demo",
+      "related": [
+        "collapse-panels",
+        "markdown-abbreviations",
+        "marker-highlights"
+      ],
+      "random": [
+        "markdown-gallery",
+        "spoilers"
+      ]
+    }
   },
   {
     "id": "audio-reader",
@@ -77,11 +151,24 @@
       "Example"
     ],
     "series_id": "media-embeds",
-    "word_count": 166,
+    "word_count": 131,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-4f15d8dc90432936.json?v=4775af872c1d"
+    "body_url": "config/articles/post-4f15d8dc90432936.json?v=c27e8c837e48",
+    "reading": {
+      "prev": "video",
+      "next": "markdown-enhancements",
+      "related": [
+        "markdown-mermaid",
+        "video",
+        "markdown-extended"
+      ],
+      "random": [
+        "markdown-includes",
+        "image-grid-demo"
+      ]
+    }
   },
   {
     "id": "collapse-panels",
@@ -98,11 +185,24 @@
       "Shirone"
     ],
     "series_id": null,
-    "word_count": 225,
+    "word_count": 221,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-3183e2933d7b9e9b.json?v=6d4fbf60ad0b"
+    "body_url": "config/articles/post-3183e2933d7b9e9b.json?v=c259006c7d89",
+    "reading": {
+      "prev": "markdown-abbreviations",
+      "next": "audio-reader",
+      "related": [
+        "markdown-enhancements",
+        "markdown-abbreviations",
+        "marker-highlights"
+      ],
+      "random": [
+        "encrypted-demo",
+        "steps"
+      ]
+    }
   },
   {
     "id": "markdown-abbreviations",
@@ -119,11 +219,24 @@
       "Typography"
     ],
     "series_id": null,
-    "word_count": 175,
+    "word_count": 163,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-f8b64cbf79ff8c98.json?v=133fa0b93e95"
+    "body_url": "config/articles/post-f8b64cbf79ff8c98.json?v=d11b2283a261",
+    "reading": {
+      "prev": "markdown-includes",
+      "next": "collapse-panels",
+      "related": [
+        "marker-highlights",
+        "markdown-enhancements",
+        "collapse-panels"
+      ],
+      "random": [
+        "option-groups",
+        "steps"
+      ]
+    }
   },
   {
     "id": "markdown-includes",
@@ -142,7 +255,20 @@
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-b0dda30abf5eb6e2.json?v=74de7b6552e2"
+    "body_url": "config/articles/post-b0dda30abf5eb6e2.json?v=7f2ac5048253",
+    "reading": {
+      "prev": "marker-highlights",
+      "next": "markdown-abbreviations",
+      "related": [
+        "guide",
+        "markdown-enhancements",
+        "collapse-panels"
+      ],
+      "random": [
+        "image-grid-demo",
+        "markdown-abbreviations"
+      ]
+    }
   },
   {
     "id": "marker-highlights",
@@ -159,11 +285,24 @@
       "Typography"
     ],
     "series_id": null,
-    "word_count": 159,
+    "word_count": 155,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-b310f68db5728793.json?v=4ee76cb6dc51"
+    "body_url": "config/articles/post-b310f68db5728793.json?v=a3d2f3035b9d",
+    "reading": {
+      "prev": "option-groups",
+      "next": "markdown-includes",
+      "related": [
+        "markdown-abbreviations",
+        "markdown-enhancements",
+        "collapse-panels"
+      ],
+      "random": [
+        "markdown-mermaid",
+        "markdown-includes"
+      ]
+    }
   },
   {
     "id": "option-groups",
@@ -180,11 +319,24 @@
       "Tabs"
     ],
     "series_id": null,
-    "word_count": 224,
+    "word_count": 184,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-516cdec76455375f.json?v=b77bafeb1276"
+    "body_url": "config/articles/post-516cdec76455375f.json?v=76cdd243a000",
+    "reading": {
+      "prev": "spoilers",
+      "next": "marker-highlights",
+      "related": [
+        "markdown-enhancements",
+        "collapse-panels",
+        "markdown-abbreviations"
+      ],
+      "random": [
+        "markdown-mermaid",
+        "spoilers"
+      ]
+    }
   },
   {
     "id": "spoilers",
@@ -201,11 +353,24 @@
       "Shirone"
     ],
     "series_id": null,
-    "word_count": 83,
+    "word_count": 81,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-3bda06fe04884478.json?v=63355068b47f"
+    "body_url": "config/articles/post-3bda06fe04884478.json?v=24712d39e58b",
+    "reading": {
+      "prev": "admonitions",
+      "next": "option-groups",
+      "related": [
+        "markdown-enhancements",
+        "collapse-panels",
+        "markdown-abbreviations"
+      ],
+      "random": [
+        "expressive-code",
+        "admonitions"
+      ]
+    }
   },
   {
     "id": "admonitions",
@@ -222,11 +387,24 @@
       "Shirone"
     ],
     "series_id": null,
-    "word_count": 158,
+    "word_count": 151,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-4adfc14d990313ae.json?v=d9ab3c9f03c2"
+    "body_url": "config/articles/post-4adfc14d990313ae.json?v=b27295fd21b7",
+    "reading": {
+      "prev": "content-annotations",
+      "next": "spoilers",
+      "related": [
+        "markdown-enhancements",
+        "collapse-panels",
+        "markdown-abbreviations"
+      ],
+      "random": [
+        "markdown-mermaid",
+        "markdown-includes"
+      ]
+    }
   },
   {
     "id": "content-annotations",
@@ -243,11 +421,24 @@
       "Shirone"
     ],
     "series_id": null,
-    "word_count": 211,
+    "word_count": 116,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-8f5bdace504efada.json?v=b4672d80d09c"
+    "body_url": "config/articles/post-8f5bdace504efada.json?v=ae28cb3abf29",
+    "reading": {
+      "prev": "steps",
+      "next": "admonitions",
+      "related": [
+        "markdown-enhancements",
+        "collapse-panels",
+        "markdown-abbreviations"
+      ],
+      "random": [
+        "image-grid-demo",
+        "steps"
+      ]
+    }
   },
   {
     "id": "steps",
@@ -264,11 +455,24 @@
       "Steps"
     ],
     "series_id": null,
-    "word_count": 160,
+    "word_count": 153,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-b7595e2a863957fc.json?v=d8431a6f8a5d"
+    "body_url": "config/articles/post-b7595e2a863957fc.json?v=9b33dae1de22",
+    "reading": {
+      "prev": "mdx-showcase",
+      "next": "content-annotations",
+      "related": [
+        "markdown-enhancements",
+        "collapse-panels",
+        "markdown-abbreviations"
+      ],
+      "random": [
+        "admonitions",
+        "content-annotations"
+      ]
+    }
   },
   {
     "id": "mdx-showcase",
@@ -286,11 +490,24 @@
       "Svelte"
     ],
     "series_id": null,
-    "word_count": 570,
+    "word_count": 607,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-15ff6005bb605ffc.json?v=334a65e30c04"
+    "body_url": "config/articles/post-15ff6005bb605ffc.json?v=ca7da58b66dd",
+    "reading": {
+      "prev": "image-grid-demo",
+      "next": "steps",
+      "related": [
+        "markdown-gallery",
+        "markdown-enhancements",
+        "collapse-panels"
+      ],
+      "random": [
+        "markdown-mermaid",
+        "image-grid-demo"
+      ]
+    }
   },
   {
     "id": "image-grid-demo",
@@ -307,11 +524,24 @@
       "Markdown"
     ],
     "series_id": null,
-    "word_count": 1337,
+    "word_count": 1213,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-381434fdfc0cc3da.json?v=a24db0347b57"
+    "body_url": "config/articles/post-381434fdfc0cc3da.json?v=c9dc1a31c350",
+    "reading": {
+      "prev": "markdown-mermaid",
+      "next": "mdx-showcase",
+      "related": [
+        "encrypted-demo",
+        "markdown-mermaid",
+        "expressive-code"
+      ],
+      "random": [
+        "collapse-panels",
+        "guide"
+      ]
+    }
   },
   {
     "id": "markdown-mermaid",
@@ -332,7 +562,20 @@
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-06b0881d0697320a.json?v=519b4ed43f80"
+    "body_url": "config/articles/post-06b0881d0697320a.json?v=f7c8efd0fef5",
+    "reading": {
+      "prev": "markdown-extended",
+      "next": "image-grid-demo",
+      "related": [
+        "markdown-extended",
+        "markdown-gallery",
+        "encrypted-demo"
+      ],
+      "random": [
+        "steps",
+        "image-grid-demo"
+      ]
+    }
   },
   {
     "id": "markdown-extended",
@@ -349,11 +592,24 @@
       "Markdown"
     ],
     "series_id": "markdown-syntax-guide",
-    "word_count": 228,
+    "word_count": 217,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-d8c746c42a631134.json?v=e5f7d00b72e7"
+    "body_url": "config/articles/post-d8c746c42a631134.json?v=3815a9d71c04",
+    "reading": {
+      "prev": "markdown",
+      "next": "markdown-enhancements",
+      "related": [
+        "markdown-mermaid",
+        "markdown-enhancements",
+        "collapse-panels"
+      ],
+      "random": [
+        "spoilers",
+        "markdown-includes"
+      ]
+    }
   },
   {
     "id": "expressive-code",
@@ -373,7 +629,20 @@
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-564159017adf5863.json?v=80ae84ddb1a4"
+    "body_url": "config/articles/post-564159017adf5863.json?v=689d847d3a6b",
+    "reading": {
+      "prev": "markdown",
+      "next": "markdown-extended",
+      "related": [
+        "markdown",
+        "guide",
+        "encrypted-demo"
+      ],
+      "random": [
+        "audio-reader",
+        "markdown-mermaid"
+      ]
+    }
   },
   {
     "id": "markdown",
@@ -389,11 +658,24 @@
       "Markdown"
     ],
     "series_id": "markdown-syntax-guide",
-    "word_count": 497,
+    "word_count": 417,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-bc18f7068971a44e.json?v=2ba3826be63a"
+    "body_url": "config/articles/post-bc18f7068971a44e.json?v=49f309d6155a",
+    "reading": {
+      "prev": "video",
+      "next": "markdown-extended",
+      "related": [
+        "expressive-code",
+        "guide",
+        "encrypted-demo"
+      ],
+      "random": [
+        "spoilers",
+        "option-groups"
+      ]
+    }
   },
   {
     "id": "video",
@@ -408,10 +690,23 @@
       "Video"
     ],
     "series_id": "media-embeds",
-    "word_count": 55,
+    "word_count": 21,
     "pinned": false,
     "encrypted": false,
     "cover_url": null,
-    "body_url": "config/articles/post-0cab1c9617404faf.json?v=d36b52e5017a"
+    "body_url": "config/articles/post-0cab1c9617404faf.json?v=ea863c2086a8",
+    "reading": {
+      "prev": null,
+      "next": "audio-reader",
+      "related": [
+        "audio-reader",
+        "markdown-mermaid",
+        "markdown-extended"
+      ],
+      "random": [
+        "collapse-panels",
+        "markdown-includes"
+      ]
+    }
   }
 ]

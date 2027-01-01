@@ -1,0 +1,43 @@
+{
+  "id": "AcgExample",
+  "title": "放映室",
+  "description": "来自排版示例的放映机、光束和胶片。",
+  "location": "Shirone",
+  "date": "2026-12-31",
+  "tags": [
+    "local",
+    "cinema",
+    "example"
+  ],
+  "protected": false,
+  "cover_url": "Images/albums/e90a26c21bd2d36843267f95-640.webp",
+  "photo_count": 3,
+  "layout": "masonry",
+  "columns": 3,
+  "photos": [
+    {
+      "url": "Images/albums/e90a26c21bd2d36843267f95.png",
+      "thumbnail": "Images/albums/e90a26c21bd2d36843267f95-640.webp",
+      "width": 960,
+      "height": 540,
+      "alt": "01",
+      "tags": []
+    },
+    {
+      "url": "Images/albums/24777e990dbb89f0713b788c.webp",
+      "thumbnail": "Images/albums/24777e990dbb89f0713b788c-640.webp",
+      "width": 480,
+      "height": 320,
+      "alt": "02",
+      "tags": []
+    },
+    {
+      "url": "Images/albums/79d6d1071077b6cac26d18ca.gif",
+      "thumbnail": "Images/albums/79d6d1071077b6cac26d18ca-640.webp",
+      "width": 480,
+      "height": 320,
+      "alt": "03",
+      "tags": []
+    }
+  ]
+}

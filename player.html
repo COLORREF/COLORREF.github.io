@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>视频播放</title>
+    <style>
+        html, body, iframe { width: 100%; height: 100%; margin: 0; border: 0; }
+        body { background: black; color: white; display: grid; place-items: center; font: 1rem system-ui; }
+        iframe { display: block; }
+        html.article { scrollbar-width: none; }
+        html.article body { display: block; height: 500vh; }
+        html.article iframe { position: sticky; top: 0; height: 100vh; }
+        p { text-align: center; padding: 0 1rem; }
+        button { font: inherit; color: inherit; background: transparent; border: 1px solid;
+                 border-radius: 1.5rem; padding: .4rem 1rem; cursor: pointer; }
+    </style>
+</head>
+<body>
+<script type="module">
+    // WASM 播放页只接受指定平台的嵌入地址，不执行文章中的 HTML。
+    const platforms = {
+        youtube: 'https://www.youtube-nocookie.com',
+        bilibili: 'https://player.bilibili.com',
+        acfun: 'https://www.acfun.cn'
+    };
+
+    function unavailable() {
+        const message = document.createElement('p');
+        message.textContent = '无法加载视频，可通过下方的链接打开来源。';
+        const retry = document.createElement('button');
+        retry.textContent = '重试';
+        retry.addEventListener('click', () => location.reload());
+        const panel = document.createElement('div');
+        panel.append(message, retry);
+        document.documentElement.classList.remove('article');
+        document.body.replaceChildren(panel);
+    }
+
+    // 跨源播放器无法向 Qt 传递滚轮事件。让本页接收浏览器向外传递的滚动，
+    // 播放器固定在视口内，只将页面的位移交给 Qt。
+    function bindArticleScroll() {
+        if (!window.frameElement) return;
+        const canvas = parent.document.getElementById('qt-shadow-container')?.shadowRoot?.querySelector('canvas');
+        if (!canvas) return;
+
+        document.documentElement.classList.add('article');
+        // 上下各留两屏，回到中点后两个方向都能继续滚动。
+        const center = () => scrollTo(0, 2 * innerHeight);
+        center();
+        window.addEventListener('resize', center);
+        window.addEventListener('scroll', () => {
+            const deltaY = scrollY - 2 * innerHeight;
+            if (Math.abs(deltaY) < 1) return;
+            center();
+            const bounds = window.frameElement.getBoundingClientRect();
+            canvas.dispatchEvent(new parent.WheelEvent('wheel', {
+                bubbles: true, cancelable: true, deltaY,
+                clientX: bounds.left + bounds.width / 2,
+                clientY: bounds.top + bounds.height / 2
+            }));
+        });
+    }
+
+    function createPlayer({provider, src, title, autoplay = true}) {
+        if (!src) return unavailable();
+        const url = new URL(src, location.href);
+        if (platforms[provider] !== url.origin) return unavailable();
+        const player = document.createElement('iframe');
+        if (crossOriginIsolated) {
+            if (!('credentialless' in player)) return unavailable();
+            player.credentialless = true;
+        }
+        // 旧文章的 src 可能带有 autoplay=1。由本次打开方式决定是否请求播放。
+        if (provider === 'youtube' || provider === 'bilibili') {
+            url.searchParams.set('autoplay', autoplay ? '1' : '0');
+        }
+        const permissions = 'fullscreen; picture-in-picture; encrypted-media';
+        player.allow = autoplay ? 'autoplay; ' + permissions : permissions;
+        player.referrerPolicy = 'strict-origin-when-cross-origin';
+        player.title = title;
+        player.addEventListener('error', unavailable, {once: true});
+        player.src = url.href;
+        document.body.replaceChildren(player);
+        bindArticleScroll();
+    }
+
+    try {
+        createPlayer(JSON.parse(decodeURIComponent(location.hash.slice(1))));
+    } catch {
+        unavailable();
+    }
+</script>
+</body>
+</html>

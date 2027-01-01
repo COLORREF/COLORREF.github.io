@@ -1,6 +1,6 @@
 {
   "variant": "multithread",
   "stem": "Shirone-Qt-multithread",
-  "js_sha256": "43d05c2462efd7f0d4e0d091111bfe8377cb876ac17e62976a24bb22ad932d06",
-  "wasm_sha256": "371bfef5bc089d79137a7d235a3288cacf9d5ee30e9279825ff15cd692134eea"
+  "js_sha256": "a2cba7ece60117d95625de7659e49ed8028d217c414684cc7f4d56487aed6c48",
+  "wasm_sha256": "97f3e8a5a534a05e37e8cac665ddaa3930bcca95915cde2ab6a2b35eea3794f9"
 }

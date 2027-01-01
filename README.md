@@ -1,11 +1,12 @@
 # Shirone-Qt 多线程 WASM 测试站点
 
-**实验测试版本，非正式发布。** 本次测试包含文章阅读、数学公式、Mermaid 图表及响应式布局。
+**实验测试版本，非正式发布。** 本次测试涵盖侧栏音乐播放、文章与视频预览、相册、动态、更多菜单各页面及移动端布局。
 
 - Qt 6.12.1 wasm_multithread / Emscripten 5.0.5 / Release / C++20 编译，轮播背景使用 QQuickWidget。
-- 前端来自 [Shirone-Qt 4b17fec](https://github.com/COLORREF/Shirone-Qt/commit/4b17fec43d2f33bec3fbd7fd66e8b23c451f5730)，产物哈希见 build-info.json。
+- 源码基线为 Shirone-Qt 本地提交 `fdc7942abb4913b025c324ae7a0eb69cb6eb2e55`，尚未推送。构建产物哈希见 `build-info.json`。
 - 入口 index.html；wasm-build.json 指向带 multithread 后缀的 JS/WASM，使用内容哈希更新缓存。
-- 配置位于 config/，图片位于 Images/，仅携带配置所需字体；保留原有文章目录和许可说明。
+- 配置位于 `config/`，图片位于 `Images/`，音频位于 `assets/`。保留原有文章目录和许可说明。
+- 点击侧栏音乐卡片可试听《晨光》和《月色》，支持点歌、进度拖动、音量、顺序循环、单曲循环和随机播放。
 - 仅上传公开站点，不包含 Flask、虚拟环境或私有原稿。
 - 此仓库仅部署多线程测试版，不提供单线程回退。
 
