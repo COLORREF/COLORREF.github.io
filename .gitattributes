@@ -3,3 +3,7 @@ Shirone-Qt-*.js -text
 *.wasm -text
 qtloader.js -text
 wasm-build.json -text
+# Keep content versions and file lengths identical on Windows and Pages.
+/config/*.json text eol=lf
+/startup.json text eol=lf
+/startup.js text eol=lf

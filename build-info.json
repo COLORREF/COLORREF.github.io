@@ -1,29 +1,37 @@
 {
   "status": "experimental-not-production",
   "source": "https://github.com/COLORREF/Shirone-Qt",
-  "source_commit": "fdc7942abb4913b025c324ae7a0eb69cb6eb2e55",
+  "source_commit": "ff8da5553abb090916235d1f8d0bbd245cfad5c9",
   "qt": "6.12.1",
   "emscripten": "5.0.5",
   "kit": "wasm_multithread",
   "cxx_standard": 20,
-  "built_date": "2027-01-01",
+  "built_date": "2027-01-02",
   "artifacts": {
     "Shirone-Qt-multithread.js": {
-      "bytes": 291716,
-      "sha256": "a2cba7ece60117d95625de7659e49ed8028d217c414684cc7f4d56487aed6c48"
+      "bytes": 291810,
+      "sha256": "1503b0b34c18b4a7bf9402455ea8048530570c79797cebd3fc77bfa2517f4a83"
     },
     "Shirone-Qt-multithread.wasm": {
-      "bytes": 31803428,
-      "sha256": "97f3e8a5a534a05e37e8cac665ddaa3930bcca95915cde2ab6a2b35eea3794f9"
+      "bytes": 31809020,
+      "sha256": "12afef6b48fe8e27e14dc6f75af4a25127918a6767b08d620a056d80e3051ed4"
     },
     "qtloader.js": {
       "bytes": 13437,
       "sha256": "adfabb64c306a4d30c0035df6e24ac099a081e4fdfdda79275b5eba2c9437beb"
     },
     "wasm-build.json": {
-      "bytes": 241,
-      "sha256": "8d7a350cd41eb3de9704cc09bca95d79d2fb07f60b21ad41293cad3e39667be6"
+      "bytes": 268,
+      "sha256": "242cfb08c2c37b8211e0c997c9c95931d818ab31bd8a192096b1a699342642f9"
+    },
+    "startup.json": {
+      "bytes": 3675,
+      "sha256": "bbdb58c78ff7007d1512d347d92db950cba517623db6e66b1e376cfe33892782"
+    },
+    "startup.js": {
+      "bytes": 8713,
+      "sha256": "c489e11990eda82f11d81fad0640df4088f84e90e36df6daa3c2b608001532d9"
     }
   },
-  "source_published": false
+  "source_published": true
 }
